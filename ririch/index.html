@@ -3,21 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ririch Poster</title>
+<title>Ririch Poster — Publish and schedule short videos for the Ririch channel</title>
+<meta name="description" content="Ririch Poster uploads, schedules and measures the Ririch channel's own short videos on YouTube, TikTok, Instagram and Facebook.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="/ririch/"><img src="/icon-512.png" alt="Ririch Poster icon">Ririch Poster</a>
+  <div class="links">
+    <a href="#features">Features</a>
+    <a href="#how-it-works">How it works</a>
+    <a href="/ririch/privacy/">Privacy</a>
+    <a href="/ririch/terms/">Terms</a>
+  </div>
+</div></header>
+
 <main>
-  <nav><a href="/">Home</a></nav>
-  <h1>Ririch Poster</h1>
-  <p>Ririch Poster is a private, internal tool used only by the owner of the Ririch channel. It is not offered to other users.</p>
-  <h2>What it does</h2>
-  <ul>
-    <li>Uploads the channel's own short videos and schedules their publishing time on YouTube, Facebook, Instagram and TikTok.</li>
-    <li>Reads the channel's own video statistics (views, watch time, likes, comments, shares) so the owner can learn which videos work better.</li>
-  </ul>
-  <p>It runs on the owner's own computer. It does not access any other person's account.</p>
-  <p><a href="/ririch/privacy/">Privacy Policy</a> · <a href="/ririch/terms/">Terms of Service</a></p>
+  <section class="hero">
+    <img src="/icon-512.png" alt="Ririch Poster app icon">
+    <div class="text">
+      <span class="badge">Internal tool · used only by the Ririch channel owner</span>
+      <h1>Ririch Poster</h1>
+      <p>Publish, schedule and measure the Ririch channel's short videos on YouTube, TikTok, Instagram and Facebook from one place.</p>
+      <p class="muted">Ririch is a Thai short-video channel that tells the stories behind companies, brands and everyday money topics.</p>
+    </div>
+  </section>
+
+  <h2 id="features">Features</h2>
+  <div class="grid">
+    <div class="card"><h3>Upload &amp; schedule</h3><p>Uploads a finished vertical video with its title, caption, hashtags and cover image, and sets the publish time on each platform.</p></div>
+    <div class="card"><h3>Post to TikTok with review</h3><p>Before anything is posted to TikTok, a confirmation page shows the video preview, the TikTok account, privacy level, comment/duet/stitch settings and content disclosure. Nothing is pre-selected; the owner chooses and confirms every post.</p></div>
+    <div class="card"><h3>Send to TikTok drafts</h3><p>A video can instead be sent to the owner's TikTok inbox as a draft, to be edited and posted inside the TikTok app.</p></div>
+    <div class="card"><h3>Performance statistics</h3><p>Reads views, watch time, likes, comments and shares of the channel's own videos, so the owner can learn which topics and styles work best.</p></div>
+    <div class="card"><h3>Posting status</h3><p>Checks each upload's processing status and records the final post link next to the video's files.</p></div>
+    <div class="card"><h3>Private by design</h3><p>Runs only on the owner's own computer. Access tokens never leave that computer, and no other person's account is accessed.</p></div>
+  </div>
+
+  <h2 id="how-it-works">How it works</h2>
+  <ol class="steps">
+    <li><strong>Connect accounts.</strong> The owner signs in to each platform once through its official login page and grants only the permissions listed below.</li>
+    <li><strong>Prepare a video.</strong> Each finished video has a small description file with its title, caption, hashtags, cover and planned publish time.</li>
+    <li><strong>Approve.</strong> The owner reviews the list of videos and approves the schedule. Nothing is published without this approval.</li>
+    <li><strong>Publish.</strong> Ririch Poster uploads each video to the platform. For TikTok the owner confirms every post on the confirmation page, or sends it to drafts.</li>
+    <li><strong>Learn.</strong> One to two weeks later, the tool reads each video's statistics so the next videos can be improved.</li>
+  </ol>
+
+  <h2 id="platforms">Platforms and permissions</h2>
+  <table>
+    <tr><th>Platform</th><th>What Ririch Poster does</th><th>Permissions</th></tr>
+    <tr><td>TikTok</td><td>Shows the owner's TikTok name and avatar on the confirmation page; posts the owner's video or sends it to drafts.</td><td>user.info.basic, video.upload, video.publish</td></tr>
+    <tr><td>YouTube</td><td>Uploads Shorts with a scheduled publish time and cover; reads YouTube Analytics for the channel's own videos.</td><td>YouTube Data API (upload), YouTube Analytics (read-only)</td></tr>
+    <tr><td>Instagram / Facebook</td><td>Publishes Reels to the owner's own account and Page and reads their insights.</td><td>Content publishing and insights for the owner's own account</td></tr>
+  </table>
+
+  <h2 id="who">Who can use it</h2>
+  <p>Ririch Poster is not a public service and has no sign-up. It is used only by the owner of the Ririch channel to manage that channel's own accounts. This website has no login page.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Questions or requests: open an issue at <a href="https://github.com/Brighto900/brighto900.github.io/issues">github.com/Brighto900/brighto900.github.io/issues</a>.</p>
 </main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 Ririch Poster</span>
+  <a href="/ririch/privacy/">Privacy Policy</a>
+  <a href="/ririch/terms/">Terms of Service</a>
+  <a href="/">Brighto900</a>
+</div></footer>
 </body>
 </html>

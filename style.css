@@ -1,7 +1,31 @@
 body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6; color: #1d1d1f; background: #fafafa; margin: 0; }
-main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+main { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
 h1 { font-size: 2rem; margin-bottom: .25rem; }
-h2 { font-size: 1.2rem; margin-top: 2rem; }
+h2 { font-size: 1.3rem; margin-top: 2.5rem; }
+h3 { font-size: 1.05rem; margin: 0 0 .4rem; }
 a { color: #0b57d0; }
 .muted { color: #666; font-size: .9rem; }
 nav { margin-bottom: 2rem; font-size: .9rem; }
+.site-header { background: #fff; border-bottom: 1px solid #e5e5e5; }
+.site-header .inner { max-width: 860px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #1d1d1f; text-decoration: none; font-size: 1.1rem; }
+.brand img { width: 36px; height: 36px; border-radius: 8px; }
+.site-header .links { margin-left: auto; display: flex; gap: 18px; font-size: .95rem; flex-wrap: wrap; }
+.site-header .links a { color: #1d1d1f; text-decoration: none; }
+.site-header .links a:hover { color: #0b57d0; }
+.hero { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; margin: 16px 0 8px; }
+.hero img { width: 140px; height: 140px; border-radius: 28px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+.hero .text { flex: 1; min-width: 260px; }
+.hero p { font-size: 1.1rem; color: #333; margin: .4rem 0; }
+.badge { display: inline-block; background: #eef3fe; color: #0b57d0; border-radius: 999px; padding: 2px 12px; font-size: .85rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid #e5e5e5; border-radius: 12px; padding: 18px; }
+.card p { margin: 0; color: #444; font-size: .95rem; }
+ol.steps { padding-left: 1.3rem; }
+ol.steps li { margin-bottom: .6rem; }
+table { border-collapse: collapse; width: 100%; background: #fff; font-size: .95rem; }
+th, td { border: 1px solid #e5e5e5; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f3f3f3; }
+.site-footer { border-top: 1px solid #e5e5e5; background: #fff; }
+.site-footer .inner { max-width: 860px; margin: 0 auto; padding: 20px; font-size: .9rem; color: #666; display: flex; gap: 18px; flex-wrap: wrap; }
+.site-footer a { color: #444; }
