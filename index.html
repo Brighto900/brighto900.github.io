@@ -203,6 +203,9 @@
   // ลิงก์แยกตามช่องทาง: ?ref=tiktok  ?ref=line  ?ref=instagram  ?ref=fastwork
   const GOATCOUNTER_CODE = 'brighto';
   if (GOATCOUNTER_CODE) {
+    // นับทุก ?ref= เป็นหน้าเดียวกัน (ที่มายังเก็บแยกให้) และส่งชื่อปุ่มเป็นข้อความอ่านง่าย
+    window.goatcounter = { path: p => p.replace(/\?.*$/, '') };
+    document.querySelectorAll('[data-goatcounter-click]').forEach(a => { a.dataset.goatcounterTitle = a.innerText.trim().replace(/\s+/g, ' '); });
     const s = document.createElement('script');
     s.async = true; s.src = 'https://gc.zgo.at/count.js';
     s.dataset.goatcounter = `https://${GOATCOUNTER_CODE}.goatcounter.com/count`;
