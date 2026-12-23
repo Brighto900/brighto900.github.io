@@ -60,6 +60,7 @@
 
   /* ---- ช่องทาง: สีตามแพลตฟอร์ม ---- */
   .channels { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--edge); margin-top: var(--edge); }
+  .channels li:last-child { grid-column: span 2; }  /* 7 ปุ่ม: ปุ่มสุดท้ายเต็มแถวบนมือถือ */
   .channels a {
     display: flex; flex-direction: column; justify-content: space-between; gap: 28px; height: 100%; min-height: 148px; padding: 18px;
     border-radius: 22px; color: #fff; text-decoration: none; transition: transform .2s ease-out;
@@ -103,7 +104,9 @@
   .note { padding: 20px var(--pad) 4px; color: var(--soft); font-size: .95rem; }
 
   @media (min-width: 760px) {
-    .channels { grid-template-columns: repeat(3, 1fr); }
+    .channels { grid-template-columns: repeat(12, 1fr); }  /* แถวบน 4 ปุ่ม แถวล่าง 3 ปุ่ม */
+    .channels li { grid-column: span 3; }
+    .channels li:nth-child(n+5) { grid-column: span 4; }
     .top { grid-template-columns: 1.65fr 1fr; }
     .hero { grid-row: 1; min-height: clamp(500px, 50vw, 700px); grid-template-rows: 1fr auto auto auto; }
     .photo { grid-column: 2; height: 100%; min-height: 0; aspect-ratio: auto; object-position: 52% 30%; }
@@ -113,8 +116,9 @@
     .about, .contact { grid-template-columns: 1fr 1fr; gap: 64px; }
     dl { grid-template-columns: repeat(3, auto); }
   }
-  @media (min-width: 1080px) {
-    .channels { grid-template-columns: repeat(6, 1fr); }
+  @media (min-width: 1240px) {
+    .channels { grid-template-columns: repeat(7, 1fr); }
+    .channels li:nth-child(n) { grid-column: auto; }
     .channels a { min-height: 220px; padding: 22px; }
     .channels .tiktok { padding: 18px; }
   }
@@ -149,6 +153,7 @@
 
   <ul class="channels" aria-label="ช่องทางติดตาม">
     <li><a class="tiktok" data-goatcounter-click="click-tiktok" href="https://www.tiktok.com/@brighto_900" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#tiktok"/></svg><span><strong>TikTok</strong><span>@brighto_900</span></span></a></li>
+    <li><a class="tiktok" data-goatcounter-click="click-tiktok-space" href="https://www.tiktok.com/@brighto_space" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#tiktok"/></svg><span><strong>TikTok</strong><span>@brighto_space</span></span></a></li>
     <li><a class="instagram" data-goatcounter-click="click-instagram" href="https://www.instagram.com/brighto_900" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#instagram"/></svg><span><strong>Instagram</strong><span>@brighto_900</span></span></a></li>
     <li><a class="youtube" data-goatcounter-click="click-youtube" href="https://www.youtube.com/@Brighto_900" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#youtube"/></svg><span><strong>YouTube</strong><span>@Brighto_900</span></span></a></li>
     <li><a class="facebook" data-goatcounter-click="click-facebook" href="https://www.facebook.com/brighto900" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#facebook"/></svg><span><strong>Facebook</strong><span>brighto900</span></span></a></li>
